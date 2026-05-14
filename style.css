@@ -1,0 +1,275 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #0a0a0a;
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+}
+header {
+    box-shadow: 0 4px 20px rgba(255,215,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo {
+    font-size: 22px;
+    color: gold;
+    font-weight: bold;
+}
+
+nav a {
+    color: gold;
+    margin: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px;
+    background: linear-gradient(to right, rgb(0, 0, 0), #351313);
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* Products */
+#products {
+    text-align: center;
+    padding: 50px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    margin: 15px;
+    padding: 15px;
+    border-radius: 20px;
+    width: 250px;
+    transition: 0.4s;
+    box-shadow: 0 0 20px rgba(255,215,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 30px gold;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Contact */
+#contact {
+    text-align: center;
+    padding: 50px;
+}
+
+/* WhatsApp Floating */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* HERO TEXT FIX */
+.hero-text {
+    text-align: center;
+    color: white;
+}
+
+.hero .tag {
+    font-style: italic;
+    color: #ccc;
+}
+
+/* GALLERY */
+.gallery {
+    text-align: center;
+    padding: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}.packaging {
+    padding: 50px;
+    text-align: center;
+}
+
+.pack-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.pack-box img {
+    width: 100%;
+    max-width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.pack-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.pack-text h3 {
+    color: gold;
+}
+
+.highlight {
+    margin-top: 10px;
+    color: #ccc;
+}
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    background: orange;
+    transform: scale(1.05);
+}
+
+.topbar {
+    background: gold;
+    color: black;
+    text-align: center;
+    padding: 5px;
+    font-size: 14px;
+}
+.reviews {
+    text-align: center;
+    padding: 40px;
+}
+@media(max-width: 600px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+.topbar {
+    background: gold;
+    color: black;
+    text-align: center;
+    padding: 6px;
+    font-size: 14px;
+}
+
+/* WHY SECTION */
+.why {
+    text-align: center;
+    padding: 40px;
+}
+
+.why-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.why-grid div {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* REVIEWS */
+.reviews {
+    text-align: center;
+    padding: 40px;
+}
+.more-products {
+    text-align: center;
+    padding: 50px;
+}
+body {
+    background: linear-gradient(-45deg, #0a0a0a, #1a0f0f, #2b1d0e, #000000);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+}
+
+@keyframes bgMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}

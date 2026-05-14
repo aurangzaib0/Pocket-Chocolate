@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAIBO FRIENDS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    Free Delivery on Orders Above Rs.2000 🎁
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">ZAIBO FRIENDS</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#packaging">Packaging</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Luxury Customized Chocolates</h1>
+        <p>Made with Dry Fruits & Love</p>
+        <p class="tag">“Love You Mom” • “Happy Birthday” • Your Name</p>
+        <button onclick="scrollToProducts()">Shop Now</button>
+    </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+    <h2>Why Choose ZAIBO FRIENDS?</h2>
+    <div class="why-grid">
+        <div>🍫 Premium Ingredients</div>
+        <div>💝 Perfect Gift Choice</div>
+        <div>✨ Customized Designs</div>
+        <div>🥜 Healthy Dry Fruits</div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+    <h2>Our Collection</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="images/choc1.jpg">
+            <h3>Heart Chocolate</h3>
+            <p>Premium hearts with dry fruits</p>
+            <button onclick="addToCart('Heart Chocolate')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/choc2.jpg">
+            <h3>Name Chocolate</h3>
+            <p>Customized with your name</p>
+            <button onclick="addToCart('Name Chocolate')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?q=80&w=1200">
+            <h3>Dry Fruit Bar</h3>
+            <p>Loaded with nuts</p>
+            <button onclick="addToCart('Dry Fruit Bar')">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<!-- PACKAGING -->
+<section id="packaging" class="packaging">
+    <h2>VIP Packaging</h2>
+
+    <div class="pack-box">
+        <img src="images/box.jpg">
+
+        <div class="pack-text">
+            <h3>Premium Gift Boxes</h3>
+            <p>
+                We provide luxury packaging according to your order.
+                Perfect for gifts and special occasions.
+            </p>
+            <p class="highlight">
+                🎁 Elegant • Customized • Ready to Gift
+            </p>
+        </div>
+    </div>
+</section>
+<section class="more-products">
+    <h2>More Chocolate Designs</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?q=80&w=1200">
+            <h3>Almond Crunch</h3>
+            <p>Rich chocolate topped with almonds</p>
+            <button onclick="addToCart('Almond Crunch')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587248720327-8eb72564be1e?q=80&w=1200">
+            <h3>Dry Fruit Mix</h3>
+            <p>Fresh handmade Chocolate</p>
+            <button onclick="addToCart('Dry Fruit Mix')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/choc3.jpg">
+            <h3>Luxury Chocolate Bar</h3>
+            <p>Premium cocoa with dry fruits</p>
+            <button onclick="addToCart('Luxury Bar')">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+<!-- REVIEWS -->
+<section class="reviews">
+    <h2>What Customers Say</h2>
+    <p>⭐⭐⭐⭐⭐ “Amazing quality & taste!”</p>
+    <p>⭐⭐⭐⭐⭐ “Best gift option ever”</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        ZAIBO FRIENDS creates luxury handmade chocolates with premium dry fruits.
+        We specialize in customized chocolates that turn moments into memories.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Order Now</h2>
+    <p>📞 03312298149</p>
+    <p>📧 aurangzaibqumbrani@gmail.com</p>
+    <p>📍 Lahore / Quetta</p>
+    <button onclick="orderWhatsApp()">Order on WhatsApp</button>
+</section>
+
+<a href="https://wa.me/923312298149" class="whatsapp">💬</a>
+
+<footer>
+    <p>© 2026 ZAIBO FRIENDS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
